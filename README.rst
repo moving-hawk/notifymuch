@@ -15,7 +15,7 @@ seen' and not shown again for two days (configurable).
 Installation and usage
 ----------------------
 
-The program requires Python 3, setuptools, pygobject and notmuch.
+The program requires Python 3, setuptools, pygobject and notmuch2.
 It can be installed together with its dependencies using::
 
     pip install .

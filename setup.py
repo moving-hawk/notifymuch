@@ -21,7 +21,7 @@ setup(
     scripts=["bin/notifymuch"],
 
     install_requires=[
-        "notmuch",
+        "notmuch2",
         "pygobject",
     ],
 )
